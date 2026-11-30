@@ -37,10 +37,16 @@ In `samt-qa/auto-otp-copy` → Settings → Secrets and variables → Actions, a
 
 ## 3. Local signed build (optional)
 
-Create `keystore.properties` in the project root (ignored by git):
+Keep the key in the project's `signing/` folder. The whole folder is ignored by git, so it is never pushed:
 
 ```
-storeFile=C:/secure/samt-otp-release.jks
+signing/samt-otp-release.jks
+```
+
+Then create `keystore.properties` in the project root (also ignored by git):
+
+```
+storeFile=signing/samt-otp-release.jks
 storePassword=...
 keyAlias=samt-otp
 keyPassword=...
