@@ -18,7 +18,11 @@ keytool -genkeypair -v -keystore samt-otp-release.jks -alias samt-otp -keyalg RS
 keytool -list -v -keystore samt-otp-release.jks -alias samt-otp | grep SHA256
 ```
 
-SHA-256 certificate fingerprint: `(fill in once the key exists)`
+SHA-256 certificate fingerprint (created 2026-11-30):
+
+```
+CD:5B:AD:C9:11:5E:89:D2:5C:AD:99:54:CF:88:C3:94:28:35:E2:BD:28:96:1E:5B:01:6F:6C:38:83:5B:BB:8C
+```
 
 ## 2. Configure GitHub secrets
 
