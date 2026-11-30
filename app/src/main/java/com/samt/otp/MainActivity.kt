@@ -7,10 +7,10 @@ import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.appcompat.app.AppCompatDelegate
-import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -56,40 +56,39 @@ private fun AppRoot(container: AppContainer, initial: Settings) {
     val screen = stack.last()
 
     OtpCopyTheme(dynamicColor = settings.dynamicColor) {
-        Box(
-            Modifier
-                .fillMaxSize()
-                .background(MaterialTheme.colorScheme.background)
-        ) {
-            if (!settings.onboardingDone) {
-                OnboardingScreen(
-                    permissionChecker = container.permissionChecker,
-                    onFinish = { scope.launch { container.settings.setOnboardingDone() } }
-                )
-                return@Box
-            }
+        // Surface (not a plain background) so text defaults to onBackground in dark mode.
+        Surface(Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) {
+            Box(Modifier.fillMaxSize()) {
+                if (!settings.onboardingDone) {
+                    OnboardingScreen(
+                        permissionChecker = container.permissionChecker,
+                        onFinish = { scope.launch { container.settings.setOnboardingDone() } }
+                    )
+                    return@Box
+                }
 
-            BackHandler(enabled = stack.size > 1) { stack = stack.dropLast(1) }
-            val push: (Screen) -> Unit = { stack = stack + it }
-            val pop: () -> Unit = { stack = stack.dropLast(1) }
+                BackHandler(enabled = stack.size > 1) { stack = stack.dropLast(1) }
+                val push: (Screen) -> Unit = { stack = stack + it }
+                val pop: () -> Unit = { stack = stack.dropLast(1) }
 
-            when (screen) {
-                Screen.HOME -> HomeScreen(
-                    viewModel = viewModel { HomeViewModel(container) },
-                    onOpenSettings = { push(Screen.SETTINGS) },
-                    onOpenFix = { push(Screen.FIX) }
-                )
+                when (screen) {
+                    Screen.HOME -> HomeScreen(
+                        viewModel = viewModel { HomeViewModel(container) },
+                        onOpenSettings = { push(Screen.SETTINGS) },
+                        onOpenFix = { push(Screen.FIX) }
+                    )
 
-                Screen.SETTINGS -> SettingsScreen(
-                    viewModel = viewModel { SettingsViewModel(container) },
-                    onBack = pop,
-                    onOpenFix = { push(Screen.FIX) }
-                )
+                    Screen.SETTINGS -> SettingsScreen(
+                        viewModel = viewModel { SettingsViewModel(container) },
+                        onBack = pop,
+                        onOpenFix = { push(Screen.FIX) }
+                    )
 
-                Screen.FIX -> FixNotificationsScreen(
-                    viewModel = viewModel { SettingsViewModel(container) },
-                    onBack = pop
-                )
+                    Screen.FIX -> FixNotificationsScreen(
+                        viewModel = viewModel { SettingsViewModel(container) },
+                        onBack = pop
+                    )
+                }
             }
         }
     }
