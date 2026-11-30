@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ناسخ الرمز</string>
+
+    <!-- Common -->
+    <string name="action_settings">الإعدادات</string>
+    <string name="action_back">رجوع</string>
+    <string name="action_open_settings">افتح الإعدادات</string>
+    <string name="action_allow">السماح</string>
+    <string name="action_next">التالي</string>
+    <string name="action_skip">تخطٍّ</string>
+    <string name="action_fix">إصلاح</string>
+    <string name="action_open_app_info">افتح معلومات التطبيق</string>
+    <string name="badge_offline">بدون إنترنت</string>
+
+    <!-- Onboarding -->
+    <string name="onb_step">الخطوة %1$d من %2$d</string>
+    <string name="onb_welcome_title">مرحباً</string>
+    <string name="onb_welcome_body">ننسخ رمز التحقق تلقائياً لحظة وصوله، وكل شيء يبقى على جهازك بدون إنترنت.</string>
+    <string name="onb_sms_title">رسائل SMS</string>
+    <string name="onb_sms_body">اسمح للتطبيق باستقبال الرسائل لينسخ الرموز حتى والتطبيق مغلق. الرسائل تُقرأ على جهازك فقط ولا تُحفظ.</string>
+    <string name="onb_sms_granted">الوصول للرسائل مفعّل</string>
+    <string name="onb_sms_denied_forever">تم رفض الإذن. فعّله من إعدادات التطبيق.</string>
+    <string name="onb_apps_title">واتساب والتطبيقات (اختياري)</string>
+    <string name="onb_apps_body">اسمح للتطبيق بقراءة الإشعارات ليلتقط الرموز من واتساب وتيليجرام والإيميل ومحادثات RCS.</string>
+    <string name="onb_apps_granted">الوصول للإشعارات مفعّل</string>
+    <string name="action_open_notification_access">افتح الوصول للإشعارات</string>
+    <string name="onb_finish">ابدأ</string>
+    <string name="restricted_help_title">الخيار رمادي ولا يمكن تفعيله؟</string>
+    <string name="restricted_help_body">لأن التطبيق مثبّت من ملف، يحمي أندرويد هذا الإعداد. افتح معلومات التطبيق ← ⋮ (أعلى الشاشة) ← السماح بالإعدادات المقيّدة، ثم حاول مرة أخرى.</string>
+    <string name="battery_title">يُنصح به: إبقاء التطبيق يعمل</string>
+    <string name="battery_body">أوقف تحسين البطارية حتى لا يوقف الهاتف التطبيق.</string>
+    <string name="action_battery">إيقاف تحسين البطارية</string>
+    <string name="battery_ok">تحسين البطارية متوقف</string>
+    <string name="vendor_tips_title">تلميحات حسب نوع هاتفك</string>
+    <string name="vendor_samsung">سامسونج: الإعدادات ← البطارية ← حدود استخدام الخلفية ← التطبيقات التي لا تدخل في وضع السكون أبداً ← أضف ناسخ الرمز.</string>
+    <string name="vendor_xiaomi">شاومي / ريدمي / بوكو: معلومات التطبيق ← فعّل التشغيل التلقائي، وتوفير البطارية ← بلا قيود. ومن الأذونات الأخرى اسمح برسائل الإشعارات (رسائل الخدمات).</string>
+    <string name="vendor_oppo">أوبو / ريلمي / ون بلس: معلومات التطبيق ← استخدام البطارية ← اسمح بالنشاط في الخلفية والتشغيل التلقائي.</string>
+    <string name="vendor_honor">هونر / هواوي: الإعدادات ← البطارية ← تشغيل التطبيقات ← ناسخ الرمز ← إدارة يدوية، وفعّل الخيارات الثلاثة.</string>
+    <string name="action_dontkillmyapp">شروحات أكثر (dontkillmyapp.com)</string>
+
+    <!-- Home -->
+    <string name="status_working_title">يعمل الآن</string>
+    <string name="status_working_body">سننسخ أي رمز يصلك</string>
+    <string name="status_setup_title">يحتاج إعداداً</string>
+    <string name="status_setup_body">هناك إذن ناقص، لذلك لا يمكن نسخ الرموز بعد</string>
+    <string name="status_redacted_title">رموز واتساب محجوبة</string>
+    <string name="status_redacted_body">أندرويد يخفي إشعارات الرموز عن التطبيق. رموز SMS ما زالت تعمل.</string>
+    <string name="sources_title">المصادر</string>
+    <string name="source_sms">رسائل SMS</string>
+    <string name="source_apps">واتساب والتطبيقات</string>
+    <string name="source_permission_missing">يحتاج إذناً. اضغط للسماح</string>
+    <string name="source_active">مفعّل</string>
+    <string name="source_off">متوقف</string>
+    <string name="last_code_title">آخر رمز تم نسخه</string>
+    <string name="last_code_empty">لا يوجد رمز بعد. يظهر الرمز هنا لمدة 10 دقائق.</string>
+    <string name="last_code_from">من: %1$s · %2$s</string>
+    <string name="last_code_reveal_hint">اضغط مطولاً للإظهار</string>
+    <string name="cd_code_hidden">رمز مخفي. اضغط مطولاً للإظهار</string>
+    <string name="source_label_sms">SMS</string>
+    <string name="source_label_notification">إشعار</string>
+    <string name="source_label_test">اختبار</string>
+    <string name="time_just_now">الآن</string>
+    <string name="action_copy_again">نسخ مرة أخرى</string>
+    <string name="action_test">اختبار</string>
+    <string name="test_message">رمز التحقق الخاص بك هو %1$s</string>
+    <string name="test_result_copied">تم نسخ رمز الاختبار. الصقه في أي مكان للتأكد.</string>
+    <string name="test_result_failed">فشل الاختبار: لم يُنسخ أي رمز.</string>
+    <string name="copied_again">تم النسخ</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">تأكيد النسخ</string>
+    <string name="notif_copied">تم نسخ الرمز ✓</string>
+
+    <!-- Settings -->
+    <string name="settings_appearance">المظهر</string>
+    <string name="theme_system">النظام</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_dark">داكن</string>
+    <string name="dynamic_color">ألوان Material You</string>
+    <string name="settings_language">اللغة</string>
+    <string name="lang_system">النظام</string>
+    <string name="settings_clear">مسح الحافظة تلقائياً</string>
+    <string name="clear_30s">30 ث</string>
+    <string name="clear_60s">60 ث</string>
+    <string name="clear_2m">2 د</string>
+    <string name="clear_off">إيقاف</string>
+    <string name="clear_note">أندرويد لا يسمح للتطبيقات برؤية الحافظة من الخلفية، لذلك قد تُمسح حتى لو نسخت شيئاً آخر في هذه الأثناء.</string>
+    <string name="settings_feedback">التنبيه</string>
+    <string name="confirm_notification">إشعار التأكيد</string>
+    <string name="confirm_notification_desc">إشعار قصير لا يحتوي الرمز</string>
+    <string name="vibration">اهتزاز</string>
+    <string name="settings_apps">التطبيقات المراقبة</string>
+    <string name="settings_fix">إصلاح إشعارات واتساب</string>
+    <string name="settings_about">حول</string>
+    <string name="about_version">الإصدار %1$s</string>
+    <string name="about_tagline">بدون إنترنت · بدون تتبع · مفتوح للمراجعة</string>
+    <string name="about_licenses">رخصة Apache 2.0. الخطوط: IBM Plex Sans Arabic و Inter و JetBrains Mono (رخصة SIL OFL 1.1).</string>
+    <string name="action_check_updates">تحقّق من التحديث</string>
+    <string name="action_source_code">الكود المصدري على GitHub</string>
+
+    <!-- Fix notifications -->
+    <string name="fix_title">إصلاح الإشعارات</string>
+    <string name="fix_intro">في أندرويد 15 وما بعده يخفي النظام إشعارات الرموز عن تطبيقات مثل هذا التطبيق. رموز SMS لا تتأثر. لكي يقرأ التطبيق الرموز من واتساب والتطبيقات الأخرى، نفّذ هذا الأمر مرة واحدة من الكمبيوتر:</string>
+    <string name="fix_status_label">الحالة الحالية</string>
+    <string name="fix_status_ok">مسموح ✅</string>
+    <string name="fix_status_blocked">غير مسموح بعد ⚠️</string>
+    <string name="fix_status_unknown">غير معروفة. أرسل رمزاً تجريبياً للتأكد</string>
+    <string name="fix_not_needed">غير مطلوب في نسخة أندرويد لديك ✅</string>
+    <string name="fix_steps_title">طريقة التنفيذ</string>
+    <string name="fix_steps">1. فعّل خيارات المطوّر وتصحيح أخطاء USB.\n2. وصّل الهاتف بكمبيوتر عليه ADB.\n3. الصق الأمر في الطرفية واضغط Enter.\n4. ارجع هنا للتأكد من الحالة.</string>
+    <string name="fix_oem_note">ريلمي أو أوبو أو ون بلس: إذا ظهرت رسالة \"does not have MANAGE_APP_OPS_MODES\"، فعّل \"Disable permission monitoring\" من خيارات المطوّر ونفّذ الأمر مرة أخرى.</string>
+    <string name="action_copy_command">نسخ الأمر</string>
+    <string name="command_copied">تم نسخ الأمر</string>
+
+    <!-- Monitored app names -->
+    <string name="app_whatsapp">واتساب</string>
+    <string name="app_whatsapp_business">واتساب للأعمال</string>
+    <string name="app_telegram">تيليجرام</string>
+    <string name="app_gmail">Gmail</string>
+    <string name="app_outlook">Outlook</string>
+    <string name="app_google_messages">رسائل Google</string>
+    <string name="app_samsung_messages">رسائل سامسونج</string>
+</resources>

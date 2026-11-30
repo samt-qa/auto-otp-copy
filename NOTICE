@@ -1,0 +1,14 @@
+OTP Copy (auto-otp-copy)
+Copyright 2026 Samt Software (samt.qa)
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This product bundles the following fonts, each licensed under the
+SIL Open Font License, Version 1.1. License texts are in the licenses/ folder.
+
+  - IBM Plex Sans Arabic, Copyright 2019 IBM Corp.            licenses/OFL-IBMPlexSansArabic.txt
+  - Inter, Copyright 2020 The Inter Project Authors           licenses/OFL-Inter.txt
+  - JetBrains Mono, Copyright 2020 The JetBrains Mono Authors licenses/OFL-JetBrainsMono.txt
+
+This product depends on AndroidX libraries (Apache License 2.0) from the
+Android Open Source Project.

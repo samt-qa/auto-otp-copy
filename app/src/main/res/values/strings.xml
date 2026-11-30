@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OTP Copy</string>
+
+    <!-- Common -->
+    <string name="action_settings">Settings</string>
+    <string name="action_back">Back</string>
+    <string name="action_open_settings">Open settings</string>
+    <string name="action_allow">Allow</string>
+    <string name="action_next">Next</string>
+    <string name="action_skip">Skip</string>
+    <string name="action_fix">Fix</string>
+    <string name="action_open_app_info">Open app info</string>
+    <string name="badge_offline">No internet</string>
+
+    <!-- Onboarding -->
+    <string name="onb_step">Step %1$d of %2$d</string>
+    <string name="onb_welcome_title">Welcome</string>
+    <string name="onb_welcome_body">We copy your verification code automatically the moment it arrives, and everything stays on your phone with no internet.</string>
+    <string name="onb_sms_title">SMS messages</string>
+    <string name="onb_sms_body">Allow OTP Copy to receive SMS so it can copy codes even when the app is closed. Messages are read on your phone only and never saved.</string>
+    <string name="onb_sms_granted">SMS access is on</string>
+    <string name="onb_sms_denied_forever">Permission was denied. Turn it on from the app settings.</string>
+    <string name="onb_apps_title">WhatsApp and apps (optional)</string>
+    <string name="onb_apps_body">Let OTP Copy read notifications to catch codes from WhatsApp, Telegram, email and RCS chats.</string>
+    <string name="onb_apps_granted">Notification access is on</string>
+    <string name="action_open_notification_access">Open notification access</string>
+    <string name="onb_finish">Start</string>
+    <string name="restricted_help_title">The option is grey and can\'t be turned on?</string>
+    <string name="restricted_help_body">Because the app was installed from a file, Android protects this setting. Open App info → ⋮ (top corner) → Allow restricted settings, then try again.</string>
+    <string name="battery_title">Recommended: keep it running</string>
+    <string name="battery_body">Turn off battery optimization so your phone doesn\'t stop the app.</string>
+    <string name="action_battery">Turn off battery optimization</string>
+    <string name="battery_ok">Battery optimization is off</string>
+    <string name="vendor_tips_title">Tips for your phone brand</string>
+    <string name="vendor_samsung">Samsung: Settings → Battery → Background usage limits → Never sleeping apps → add OTP Copy.</string>
+    <string name="vendor_xiaomi">Xiaomi / Redmi / POCO: App info → Autostart on, Battery saver → No restrictions. In Other permissions, allow Notification SMS (service messages).</string>
+    <string name="vendor_oppo">Oppo / Realme / OnePlus: App info → Battery usage → allow background activity and auto launch.</string>
+    <string name="vendor_honor">Honor / Huawei: Settings → Battery → App launch → OTP Copy → Manage manually, and turn on all three options.</string>
+    <string name="action_dontkillmyapp">More guides (dontkillmyapp.com)</string>
+
+    <!-- Home -->
+    <string name="status_working_title">Working now</string>
+    <string name="status_working_body">We\'ll copy any code you receive</string>
+    <string name="status_setup_title">Needs setup</string>
+    <string name="status_setup_body">A permission is missing, so codes can\'t be copied yet</string>
+    <string name="status_redacted_title">WhatsApp codes are hidden</string>
+    <string name="status_redacted_body">Android is hiding code notifications from the app. SMS codes still work.</string>
+    <string name="sources_title">Sources</string>
+    <string name="source_sms">SMS messages</string>
+    <string name="source_apps">WhatsApp and apps</string>
+    <string name="source_permission_missing">Permission needed. Tap to allow</string>
+    <string name="source_active">Active</string>
+    <string name="source_off">Off</string>
+    <string name="last_code_title">Last copied code</string>
+    <string name="last_code_empty">No code yet. Codes are shown here for 10 minutes.</string>
+    <string name="last_code_from">From: %1$s · %2$s</string>
+    <string name="last_code_reveal_hint">Long press to show</string>
+    <string name="cd_code_hidden">Hidden code. Long press to show</string>
+    <string name="source_label_sms">SMS</string>
+    <string name="source_label_notification">Notification</string>
+    <string name="source_label_test">Test</string>
+    <string name="time_just_now">just now</string>
+    <string name="action_copy_again">Copy again</string>
+    <string name="action_test">Test</string>
+    <string name="test_message">Your verification code is %1$s</string>
+    <string name="test_result_copied">Test code copied. Paste it anywhere to check.</string>
+    <string name="test_result_failed">Test failed: no code was copied.</string>
+    <string name="copied_again">Copied</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">Copy confirmation</string>
+    <string name="notif_copied">Code copied ✓</string>
+
+    <!-- Settings -->
+    <string name="settings_appearance">Appearance</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="dynamic_color">Material You colors</string>
+    <string name="settings_language">Language</string>
+    <string name="lang_system">System</string>
+    <string name="lang_ar" translatable="false">العربية</string>
+    <string name="lang_en" translatable="false">English</string>
+    <string name="settings_clear">Clear clipboard automatically</string>
+    <string name="clear_30s">30 s</string>
+    <string name="clear_60s">60 s</string>
+    <string name="clear_2m">2 min</string>
+    <string name="clear_off">Off</string>
+    <string name="clear_note">Android doesn\'t let apps see the clipboard from the background, so it may be cleared even if you copied something else in the meantime.</string>
+    <string name="settings_feedback">Feedback</string>
+    <string name="confirm_notification">Confirmation notification</string>
+    <string name="confirm_notification_desc">A short notification without the code</string>
+    <string name="vibration">Vibration</string>
+    <string name="settings_apps">Monitored apps</string>
+    <string name="settings_fix">Fix WhatsApp notifications</string>
+    <string name="settings_about">About</string>
+    <string name="about_version">Version %1$s</string>
+    <string name="about_tagline">No internet · No tracking · Open source</string>
+    <string name="about_company" translatable="false">Samt Software</string>
+    <string name="about_licenses">Apache License 2.0. Fonts: IBM Plex Sans Arabic, Inter, JetBrains Mono (SIL Open Font License 1.1).</string>
+    <string name="action_check_updates">Check for updates</string>
+    <string name="action_source_code">Source code on GitHub</string>
+
+    <!-- Fix notifications -->
+    <string name="fix_title">Fix notifications</string>
+    <string name="fix_intro">On Android 15 and newer, the system hides code notifications from apps like this one. SMS codes are not affected. To let the app read codes from WhatsApp and other apps, run this command once from a computer:</string>
+    <string name="fix_status_label">Current status</string>
+    <string name="fix_status_ok">Allowed ✅</string>
+    <string name="fix_status_blocked">Not allowed yet ⚠️</string>
+    <string name="fix_status_unknown">Unknown. Send a test code to check</string>
+    <string name="fix_not_needed">Not needed on your Android version ✅</string>
+    <string name="fix_steps_title">How to run it</string>
+    <string name="fix_steps">1. Turn on Developer options and USB debugging.\n2. Connect the phone to a computer that has ADB.\n3. Paste the command in a terminal and press Enter.\n4. Come back here to check the status.</string>
+    <string name="fix_oem_note">Realme, Oppo or OnePlus: if you see \"does not have MANAGE_APP_OPS_MODES\", turn on \"Disable permission monitoring\" in Developer options and run the command again.</string>
+    <string name="action_copy_command">Copy command</string>
+    <string name="command_copied">Command copied</string>
+
+    <!-- Monitored app names -->
+    <string name="app_whatsapp">WhatsApp</string>
+    <string name="app_whatsapp_business">WhatsApp Business</string>
+    <string name="app_telegram">Telegram</string>
+    <string name="app_gmail">Gmail</string>
+    <string name="app_outlook">Outlook</string>
+    <string name="app_google_messages">Google Messages</string>
+    <string name="app_samsung_messages">Samsung Messages</string>
+</resources>

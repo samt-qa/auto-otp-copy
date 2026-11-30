@@ -1,0 +1,55 @@
+name: Bug report / بلاغ عن مشكلة
+description: A code was not copied, the wrong number was copied, or something else broke.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Never paste a real code.** Replace the digits with others before sharing a message.
+        **لا تنشر رمزاً حقيقياً.** استبدل الأرقام بأرقام أخرى قبل مشاركة الرسالة.
+  - type: input
+    id: device
+    attributes:
+      label: Phone model / نوع الهاتف
+      placeholder: Samsung Galaxy S26
+    validations:
+      required: true
+  - type: input
+    id: android
+    attributes:
+      label: Android version and UI / نسخة أندرويد والواجهة
+      placeholder: Android 16, One UI 8.5
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version / نسخة التطبيق
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: dropdown
+    id: source
+    attributes:
+      label: Where did the code come from? / مصدر الرمز
+      options:
+        - SMS
+        - WhatsApp
+        - Telegram
+        - Email
+        - RCS chat (Google / Samsung Messages)
+        - Other app
+    validations:
+      required: true
+  - type: textarea
+    id: message
+    attributes:
+      label: Message text with the code replaced / نص الرسالة بعد تغيير الرمز
+      description: Also say which number you expected and which (if any) was copied.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What happened? / ماذا حدث؟
+      description: Was the app closed? Screen locked? Does the in-app Test button work?
